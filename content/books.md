@@ -33,12 +33,9 @@ desc: "This is a list of books i would like to put my hand on when i have the ti
 * **Destejiendo el arco iris** by *Richard Dawkins*
 * **Rebecca** by *Daphne du Maurier*
 * **El vizconde demediado** by *Italo Calvino*
-* **El barón rampante** by *Italo Calvino*
 * **El caballero inexistente** by *Italo Calvino*
 * **Mientras agonizo** by *William Faulkner*
 * **La vegetariana** by *Han Kang*
 * **Los misterios de Udolfo** by *Ann Radcliffe*
 * **Melmoth el errabundo** by *Charles Maturin*
-* **Como agua para chocolate** by *Laura Esquivel*
-* **Forastero en tierra extraña** by *Robert A. Heinlein*
 * **Plop** by *Rafael Pinedo*

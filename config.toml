@@ -1,5 +1,5 @@
 baseURL = "https://federicoscodelaro.com/"
-languageCode = "en-us"
+locale = "en-us"
 title = "Federico Scodelaro"
 googleAnalytics = "UA-75819066-1"
 enableRobotsTXT = true
@@ -16,3 +16,8 @@ disableKinds = ["sitemap", "taxonomy"]
     style = 'monokai'
 [params]
     description = "My name is Federico, or pudymody as i call myself on the interwebz. Im a computer science student looking to improve and develope my skills. Currently working for Brubank with Golang."
+[params.author]
+	name = "Federico Scodelaro"
+	email = "federicoscodelaro@gmail.com"
+[security]
+  allowContent = ['! ^text/org$']

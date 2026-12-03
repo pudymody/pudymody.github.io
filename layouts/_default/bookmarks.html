@@ -8,7 +8,7 @@
 	<section>
 
 
-	{{ range $.Site.Data.bookmarks }}
+	{{ range hugo.Data.bookmarks }}
 		{{ partial "bookmark_entry.html" . }}
 		<hr>
 	{{ end }}
